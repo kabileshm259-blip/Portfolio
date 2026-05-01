@@ -16,8 +16,9 @@ Thumbs.db
 *.sln
 *.sw?
 
-# Local test servers
+# Local test servers and Node
 node_modules/
+.next/
 .env
 
 # Temporarily unused profile images
